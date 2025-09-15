@@ -148,7 +148,11 @@ Check the [deployment documentation](https://docs.anthropic.com/en/docs/claude-c
 
 ## Additional Documentation
 
-For a full project overview, see [CLAUDE.md](CLAUDE.md). Additional diagrams, database schema details, release instructions, and license notes can be found in the [docs](./docs) directory.
+For a full project overview, see [CLAUDE.md](CLAUDE.md). Architecture diagrams are available in:
+- System architecture: docs/system-architecture.md
+- MVP 1–3 overview: docs/system-architecture-mvp.md
+
+Additional diagrams, database schema details, release instructions, and license notes can be found in the [docs](./docs) directory.
 
 ## 📄 License
 
